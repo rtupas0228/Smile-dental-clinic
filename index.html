@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMILE | Nude Boutique Dental Clinic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --nude-dark: #A68F7B;
+            --nude-mid: #D7C0AE;
+            --nude-light: #E8D5C4;
+            --cream: #FDFBF7;
+            --white: #FFFFFF;
+            --text: #4A443F;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--cream); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+
+        h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 600; color: var(--nude-dark); }
+
+        /* Navigation */
+        nav { position: fixed; width: 100%; padding: 25px 8%; display: flex; justify-content: space-between; align-items: center; background: rgba(253, 251, 247, 0.9); z-index: 1000; border-bottom: 1px solid var(--nude-light); }
+        .logo { font-size: 2rem; letter-spacing: 4px; color: var(--nude-dark); text-decoration: none; }
+        .nav-links a { text-decoration: none; color: var(--text); margin-left: 35px; font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; transition: 0.3s; }
+        .nav-links a:hover { color: var(--nude-dark); }
+
+        /* Hero Section */
+        .hero { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; background: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)), url('https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=2000') center/cover; }
+        .hero-content { background: rgba(255, 255, 255, 0.8); padding: 60px; border-radius: 2px; border: 1px solid var(--nude-light); }
+        .hero h1 { font-size: 4rem; margin-bottom: 10px; }
+        .hero p { letter-spacing: 5px; text-transform: uppercase; font-size: 0.9rem; color: var(--nude-dark); }
+
+        /* Space Detail Section */
+        section { padding: 100px 8%; }
+        .section-title { text-align: center; margin-bottom: 80px; }
+        .section-title h2 { font-size: 3.5rem; margin-bottom: 10px; }
+        
+        .space-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px; }
+        .space-item { background: var(--white); border: 1px solid var(--nude-light); padding: 40px; transition: 0.4s; }
+        .space-item:hover { background: var(--nude-light); transform: translateY(-5px); }
+        .space-number { font-size: 0.8rem; color: var(--nude-dark); font-weight: bold; }
+
+        /* Team Section */
+        .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 50px; }
+        .member-card { text-align: center; background: var(--white); padding: 30px; border-radius: 0 0 50px 50px; border: 1px solid var(--nude-light); }
+        .member-img { width: 120px; height: 120px; border-radius: 50%; background: var(--nude-light); margin: 0 auto 20px; }
+        .member-card h3 { font-size: 1.8rem; margin-bottom: 5px; }
+        .member-card p { font-size: 0.8rem; letter-spacing: 1px; color: var(--nude-dark); text-transform: uppercase; }
+
+        /* Appointment Form */
+        .book-container { max-width: 900px; margin: 0 auto; background: var(--white); display: flex; border: 1px solid var(--nude-light); }
+        .book-info { flex: 1; padding: 60px; background: var(--nude-light); color: var(--text); }
+        .book-form { flex: 1.5; padding: 60px; }
+        input, select, textarea { width: 100%; padding: 15px; margin-bottom: 20px; border: 1px solid var(--nude-mid); background: var(--cream); font-family: 'Montserrat'; }
+        .btn-submit { background: var(--nude-dark); color: white; padding: 20px; border: none; width: 100%; letter-spacing: 3px; cursor: pointer; transition: 0.3s; }
+        .btn-submit:hover { background: var(--text); }
+
+        footer { text-align: center; padding: 60px; border-top: 1px solid var(--nude-light); color: var(--nude-dark); font-size: 0.8rem; }
+
+        @media (max-width: 900px) { .space-grid, .team-grid, .book-container { grid-template-columns: 1fr; flex-direction: column; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">SMILE.</a>
+        <div class="nav-links">
+            <a href="#space">The Space</a>
+            <a href="#specialists">Specialists</a>
+            <a href="#book">Appointments</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>The Nude Collection</h1>
+            <p>100 SQM of Curated Dental Excellence</p>
+        </div>
+    </section>
+
+    <section id="space">
+        <div class="section-title">
+            <h2>Our Space</h2>
+            <p>Every meter optimized for aesthetic peace.</p>
+        </div>
+        <div class="space-grid">
+            <div class="space-item">
+                <span class="space-number">ZONE 01</span>
+                <h3>The Nude Lounge</h3>
+                <p>A reception area featuring organic textures, soft linen scents, and warm-white cove lighting.</p>
+            </div>
+            <div class="space-item">
+                <span class="space-number">ZONE 03</span>
+                <h3>Private Suites</h3>
+                <p>16 SQM of absolute privacy. Sound-proofed walls and ergonomic sand-colored leather seating.</p>
+            </div>
+            <div class="space-item">
+                <span class="space-number">ZONE 06</span>
+                <h3>The Studio Lab</h3>
+                <p>The heart of our craftsmanship. Where science meets the artistry of your new smile.</p>
+            </div>
+            <div class="space-item">
+                <span class="space-number">ZONE 08</span>
+                <h3>Consultation Atelier</h3>
+                <p>A drill-free environment. Just coffee, 3D imaging, and honest conversations.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="specialists" style="background: var(--white);">
+        <div class="section-header" style="text-align: center;">
+            <h2>The Specialists</h2>
+        </div>
+        <div class="team-grid">
+            <div class="member-card"><div class="member-img"></div><h3>Ri Na</h3><p>Clinical Director</p></div>
+            <div class="member-card"><div class="member-img"></div><h3>Eloissa Guardiana</h3><p>Cosmetic Design</p></div>
+            <div class="member-card"><div class="member-img"></div><h3>Katrina Tarongoy</h3><p>Orthodontics</p></div>
+            <div class="member-card"><div class="member-img"></div><h3>Kual Taima</h3><p>Oral Surgery</p></div>
+            <div class="member-card"><div class="member-img"></div><h3>Monica Cruel</h3><p>Endodontics</p></div>
+            <div class="member-card"><div class="member-img"></div><h3>Trischa Virtucio</h3><p>Pediatric Care</p></div>
+        </div>
+    </section>
+
+    <section id="book">
+        <div class="book-container">
+            <div class="book-info">
+                <h2>Visit the Clinic.</h2>
+                <p>Experience the 100 SQM boutique sanctuary. Our concierge will contact you within 2 hours.</p>
+                <br>
+                <p><b>Hours:</b> 9AM - 6PM<br><b>Location:</b> Downtown Boutique District</p>
+            </div>
+            <div class="book-form">
+                <form>
+                    <input type="text" placeholder="Full Name" required>
+                    <select required>
+                        <option value="">Choose your Specialist</option>
+                        <option>Dr. Ri Na</option>
+                        <option>Dr. Eloissa Guardiana</option>
+                        <option>Dr. Katrina Tarongoy</option>
+                        <option>Dr. Kual Taima</option>
+                        <option>Dr. Monica Cruel</option>
+                        <option>Dr. Trischa Virtucio</option>
+                    </select>
+                    <input type="date" required>
+                    <textarea placeholder="Tell us about your dream smile..."></textarea>
+                    <button type="submit" class="btn-submit">CONFIRM REQUEST</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>SMILE DENTAL CLINIC • SMART • EFFICIENT • COMPLETE</p>
+        <p>© 2024 NUDE COLLECTION BY SMILE</p>
+    </footer>
+
+</body>
+</html>
